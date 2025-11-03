@@ -1,0 +1,2 @@
+# emperor
+god of all
